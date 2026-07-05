@@ -33,10 +33,10 @@
             // 
             // textBoxClock
             // 
-            textBoxClock.BackColor = Color.LightGreen;
+            textBoxClock.BackColor = Color.Ivory;
             textBoxClock.BorderStyle = BorderStyle.None;
             textBoxClock.Font = new Font("游ゴシック", 48F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 128);
-            textBoxClock.ForeColor = SystemColors.ControlLight;
+            textBoxClock.ForeColor = SystemColors.ActiveCaptionText;
             textBoxClock.Location = new Point(0, 3);
             textBoxClock.Name = "textBoxClock";
             textBoxClock.Size = new Size(350, 129);
